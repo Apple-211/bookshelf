@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!--
+  Name: Yasmin Castro
+  Date: 12/09/2026
+  CSC 372-01
+
+  Provides the Main structure for the BookShelf app
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookShelf | Personal Reading Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BookShelf</h1>
+    <p>Your personal reading tracker 😀</p>
+
+    <nav aria-label="Account">
+      <span id="username"></span>
+      <a id="login-link" href="/auth/github">Log in with GitHub!</a>
+      <button id="logout-button" type="button" hidden>Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Discover Books 📚</h2>
+      <p>Find your next read and add it to your personal bookshelf. NOW!</p>
+
+      <form id="search-form">
+        <label for="search-input">Search by title or author :</label>
+        <input id="search-input" type="search"
+               placeholder="Search for a book..." required>
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="search-message" role="status"></p>
+      <div id="search-results" class="book-grid"></div>
+    </section>
+
+    <section>
+      <h2>My Bookshelf</h2>
+      <p id="shelf-message" role="status">
+        Log in with GitHub to manage your bookshelf.
+      </p>
+      <div id="saved-books" class="book-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>BookShelf | Created by Yasmin C.</p>
+    <p>Book data provided by:
+      <a href="https://openlibrary.org/">Open Library</a>.
+    </p>
+  </footer>
+</body>
+</html>

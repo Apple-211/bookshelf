@@ -1,0 +1,155 @@
+/*
+ * Name: Yasmin Castro
+ * Date: 12/09/2026
+ * CSC 372-01
+ *
+ * Styles the BookShelf app and its layout
+ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f6f4ee;
+  color: #333333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #f07e0b;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+h2 {
+  color: #344e41;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+label {
+  width: 100%;
+}
+
+input, select, button {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+button {
+  background-color: #ea8c08;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f4b256;
+}
+
+button:disabled {
+  background-color: #777777;
+  cursor: not-allowed;
+}
+
+a {
+  color: #ef8708;
+}
+
+footer {
+  background-color: #e7e9e0;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  background-color: #faf9f6;
+}
+
+.book-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.book-card h3, .book-card p {
+  margin: 0;
+}
+
+#username {
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  .book-grid {
+    grid-template-columns: 1fr;
+  }
+}
