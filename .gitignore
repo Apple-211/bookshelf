@@ -1,0 +1,9 @@
+# Name: Yasmin Castro
+# Date: 12/08/26
+# CSC 372- 01
+#
+# Files that shouldn't be uploaded to GitHub.
+
+node_modules/
+.env
+.DS_Store
