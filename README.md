@@ -97,19 +97,19 @@ https://openlibrary.org/developers/api
 The application is hosted on Render, with Neon providing the cloud PostgreSQL database. Production environment variables are configured securely through Render.
 
 
-##Reflection
+## Reflection
 
-##Design Decisions
+## Design Decisions
 
 I created BookShelf inspired by one of the ideas you provide in your CSC 340 class from the summer. I wanted to do something that’s simple and easy to understand. 
 
-##Challenges 
+## Challenges 
 
 One of my biggest challenges was configuring GitHub OAuth for deployment. I resolved the login issue by checking the callback URLs, reviewing the Render logs, and switching browsers. Apparently github was down today so I thought it was me but when I opened it from chrome to safari it worked. 
 
-##Learned
+## Learned
 I learned how the frontend, backend, database, and API communicate with each other. I also gained experience with CRUD operations, authentication, debugging, and deploying a full-stack web application.
 
-##Future Improvements
+## Future Improvements
 
 In the future, I would like to prevent duplicate books (if any) and allow users to rate books. I think that will be fun. 
