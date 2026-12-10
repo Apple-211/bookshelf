@@ -15,7 +15,7 @@ import { getBooks, addBook, updateBook, deleteBook } from '../models/book-model.
  */
 async function getAllBooks(req, res) {
   try {
-    let books = await getBooks(1);
+    let books = await getBooks(req.user.id);
     res.status(200).json(books);
   } catch (error) {
     console.error(error);
@@ -36,7 +36,7 @@ async function createBook(req, res) {
       return res.status(400).json({ error: 'Title is required' });
     }
 
-    let book = await addBook(1, title, author, coverUrl);
+    let book = await addBook(req.user.id, title, author, coverUrl);
     res.status(201).json(book);
   } catch (error) {
     console.error(error);
@@ -63,7 +63,7 @@ async function changeBookStatus(req, res) {
       return res.status(400).json({ error: 'Invalid reading status' });
     }
 
-    let book = await updateBook(1, bookId, status);
+    let book = await updateBook(req.user.id, bookId, status);
 
     if (!book) {
       return res.status(404).json({ error: 'Book not found' });
@@ -90,7 +90,7 @@ async function removeBook(req, res) {
       return res.status(400).json({ error: 'Invalid book ID' });
     }
 
-    let book = await deleteBook(1, bookId);
+    let book = await deleteBook(req.user.id, bookId);
 
     if (!book) {
       return res.status(404).json({ error: 'Book not found' });
