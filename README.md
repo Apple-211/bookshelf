@@ -101,7 +101,7 @@ The application is hosted on Render, with Neon providing the cloud PostgreSQL da
 
 ## Design Decisions
 
-I created BookShelf inspired by one of the ideas you provide in your CSC 340 class from the summer. I wanted to do something that’s simple and easy to understand. 
+I created BookShelf inspired by one of the ideas you provide in your CSC 340 class from the summer. I wanted to do something that’s simple and easy to understand. I chose HTML, CSS, and vanilla JavaScript because they are simple. Separated the backend into routes, controllers, and models to keep the code clean.
 
 ## Challenges 
 
